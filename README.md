@@ -19,3 +19,11 @@ No Python or separate .NET Runtime installation required.
 ---------------------------------------------------------
 <img width="1029" height="708" alt="1" src="https://github.com/user-attachments/assets/60ef673b-809d-4d83-ae3d-2c031a4b5230" />
 <img width="1029" height="709" alt="2" src="https://github.com/user-attachments/assets/00476cdd-62b3-40fc-882d-d29b93ec2c9a" />
+
+----------------------------------------------------------
+
+<p align="center">
+  <a href="[https://github.com/TrueFalse00/3D-GloBFP-v2-Link-Finder/releases/latest/download/3D-GloBFP-v2%20Link%20Finder.exe](https://github.com/TrueFalse00/3D-GloBFP-v2-Link-Finder/releases/download/v1.0.0/3D-GloBFP-v2.Link.Finder.exe)">
+    <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS%20APP-blue?style=for-the-badge&logo=windows" alt="Download for Windows">
+  </a>
+</p>
