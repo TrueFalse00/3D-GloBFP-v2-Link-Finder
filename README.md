@@ -22,8 +22,11 @@ No Python or separate .NET Runtime installation required.
 
 ----------------------------------------------------------
 
-<p align="center">
-  <a href="[https://github.com/TrueFalse00/3D-GloBFP-v2-Link-Finder/releases/latest/download/3D-GloBFP-v2%20Link%20Finder.exe](https://github.com/TrueFalse00/3D-GloBFP-v2-Link-Finder/releases/download/v1.0.0/3D-GloBFP-v2.Link.Finder.exe)">
-    <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS%20APP-blue?style=for-the-badge&logo=windows" alt="Download for Windows">
-  </a>
-</p>
+<h2 align="center">DOWNLOAD</h2>
+
+<h3 align="center">3D-GloBFP-v2 Link Finder</h3>
+
+<p align="center">   <a href="https://github.com/TrueFalse00/3D-GloBFP-v2-Link-Finder/releases/download/v1.0.0/3D-GloBFP-v2.Link.Finder.exe">     <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-2563EB?style=for-the-badge" alt="DOWNLOAD FOR WINDOWS">   </a> </p>
+
+<p align="center">   Windows 10/11 · 64-bit · Standalone Application </p>
+
