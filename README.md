@@ -1,5 +1,6 @@
-## 3D-GloBFP-v2 Link Finder
+## 3D-GloBFP-v2 Link Finder – Free Windows Tool for 3D-GloBFP Dataset
 
+A free standalone Windows application to search and download 3D-GloBFP grid files from Figshare.
 A standalone Windows utility developed to simplify access to the 3D-GloBFP v2 dataset hosted on Figshare.
 
 Users can enter Grid IDs or grid ID ranges to quickly locate the corresponding files across all 10 dataset parts and access their direct Figshare download links.
