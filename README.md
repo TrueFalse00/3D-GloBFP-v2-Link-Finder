@@ -16,3 +16,6 @@ Users can enter Grid IDs or grid ID ranges to quickly locate the corresponding f
 - Internet connection
 
 No Python or separate .NET Runtime installation required.
+---------------------------------------------------------
+<img width="1029" height="708" alt="1" src="https://github.com/user-attachments/assets/60ef673b-809d-4d83-ae3d-2c031a4b5230" />
+<img width="1029" height="709" alt="2" src="https://github.com/user-attachments/assets/00476cdd-62b3-40fc-882d-d29b93ec2c9a" />
